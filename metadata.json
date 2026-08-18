@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Rayat Najd Premium Catalog",
+  "description": "A luxury, bilingual, print-ready product catalog for Rayat Najd landscaping and nursery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

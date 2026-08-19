@@ -2,7 +2,7 @@ import { Section, BilingualContainer, EnglishContent, ArabicContent, EditableTex
 
 export function Section11Contact({ pageNumber = 44 }: { pageNumber?: number }) {
   return (
-    <Section className="bg-brand-beige !mb-0" pageNumber={pageNumber} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-about.webp">
+    <Section className="bg-brand-beige !mb-0" pageNumber={pageNumber} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/palm-trees/rayat-najd-palm-tree-nursery-04.webp">
          <BilingualContainer className="items-start">
             <EnglishContent>
                <EditableText as="h3" className="typo-eyebrow">Get in Touch</EditableText>
@@ -103,7 +103,7 @@ export function Section11Contact({ pageNumber = 44 }: { pageNumber?: number }) {
 
          <div className="mt-20 flex flex-col items-center justify-center gap-4">
             <div className="w-40 h-40 border border-brand-warm/20 bg-white p-3 shadow-3d rounded-xl">
-               <ImagePlaceholder title="QR Code" specs="Upload QR Code" className="w-full h-full border-none bg-white !shadow-none" />
+               <img src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/utility/rayat-najd-website-qr-code-01.png" alt="QR Code" className="w-full h-full border-none bg-white object-contain" />
             </div>
             <div className="flex gap-16 text-center">
                <EditableText as="div" className="text-brand-dark/50 text-[10px] font-sans uppercase tracking-widest leading-relaxed">

@@ -6,7 +6,7 @@ export function SectionCapabilities({ startPageNumber = 10 }: { startPageNumber?
     {
       en: "Landscape & Gardens",
       ar: "تنسيق المواقع والتشجير والحدائق",
-      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-services.webp",
+      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-02.webp",
       descEn: "Comprehensive landscape architecture, urban open space greening, and commercial master-planned garden execution tailored to the environmental conditions of the Kingdom.",
       descAr: "تصميم وتنفيذ متكامل لمشاريع تنسيق المواقع والمساحات المفتوحة والحدائق الكبرى، بما يتواءم مع المعايير البيئية والمناخية في المملكة.",
       keyCapabilitiesEn: [
@@ -23,7 +23,7 @@ export function SectionCapabilities({ startPageNumber = 10 }: { startPageNumber?
     {
       en: "Plant & Tree Supply",
       ar: "توريد النباتات والأشجار",
-      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-hero.webp",
+      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-05.webp",
       descEn: "Reliable bulk procurement and supply of acclimatized native and ornamental trees, shrubs, and groundcovers meeting rigorous project specifications.",
       descAr: "توريد موثوق وعالي الكفاءة للنباتات والأشجار المحلية والمستأنسة، والشجيرات، ومغطيات التربة وفق أعلى المواصفات الفنية المعتمدة للمشاريع.",
       keyCapabilitiesEn: [
@@ -40,7 +40,7 @@ export function SectionCapabilities({ startPageNumber = 10 }: { startPageNumber?
     {
       en: "Nursery & Plant Production Capabilities",
       ar: "قدرات المشاتل والإنتاج النباتي",
-      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/hero-selects/rayat-najd-hero-banner-nursery-01.webp",
+      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-06.webp",
       descEn: "Modern nursery infrastructure and propagation facilities dedicated to mass production, seedling development, and plant conditioning for national greening demands.",
       descAr: "بنية تحتية متطورة للمشاتل ومرافق إكثار متقدمة مخصصة للإنتاج الكمي ورعاية الشتلات وتأهيل النباتات لتلبية متطلبات برامج التشجير الوطنية.",
       keyCapabilitiesEn: [
@@ -57,7 +57,7 @@ export function SectionCapabilities({ startPageNumber = 10 }: { startPageNumber?
     {
       en: "Large-Scale Project Supply",
       ar: "التوريد للمشاريع الكبرى",
-      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-projects.webp",
+      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-08.webp",
       descEn: "Specialized supply chain and logistics capabilities engineered to support giga-projects, infrastructure developments, and government afforestation initiatives.",
       descAr: "سلاسل إمداد وخدمات لوجستية متخصصة لدعم المشاريع العملاقة ومشاريع البنية التحتية والمبادرات الحكومية لزيادة الغطاء النباتي.",
       keyCapabilitiesEn: [
@@ -91,7 +91,7 @@ export function SectionCapabilities({ startPageNumber = 10 }: { startPageNumber?
     {
       en: "Urban Landscape Development",
       ar: "تطوير المشهد الحضري",
-      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-palms.webp",
+      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-09.webp",
       descEn: "Transforming urban corridors, highway medians, streetscapes, and civic plazas into sustainable green corridors that improve urban quality of life.",
       descAr: "تحسين وتطوير المشهد الحضري عبر تشجير الطرق والميادين والمحاور الحضرية لتعزيز جودة الحياة والحد من الانبعاثات الكربونية.",
       keyCapabilitiesEn: [
@@ -108,7 +108,7 @@ export function SectionCapabilities({ startPageNumber = 10 }: { startPageNumber?
     {
       en: "Irrigation Solutions",
       ar: "حلول وأنظمة الري",
-      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-01.webp",
+      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-10.webp",
       descEn: "Deployment of water-efficient irrigation networks, automated control systems, and water distribution infrastructure for large-scale agricultural and landscaping projects.",
       descAr: "تصميم وتنفيذ شبكات الري الموفرة للمياه وأنظمة التحكم الآلي ومحطات الضخ المتقدمة للمشاريع الزراعية وتنسيق المواقع واسعة النطاق.",
       keyCapabilitiesEn: [
@@ -125,7 +125,7 @@ export function SectionCapabilities({ startPageNumber = 10 }: { startPageNumber?
     {
       en: "Landscape Maintenance",
       ar: "صيانة المسطحات الخضراء والمواقع",
-      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-trees.webp",
+      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-10.webp",
       descEn: "Comprehensive preventive maintenance programs covering agronomic health, tree pruning, integrated pest management, and irrigation maintenance for asset longevity.",
       descAr: "برامج صيانة وقائية وتشغيل شامل لضمان استدامة الغطاء النباتي، وتقليم الأشجار، والإدارة المتكاملة للآفات، وصيانة أنظمة الري.",
       keyCapabilitiesEn: [
@@ -142,7 +142,7 @@ export function SectionCapabilities({ startPageNumber = 10 }: { startPageNumber?
     {
       en: "Sustainability & Greening Initiatives",
       ar: "مبادرات الاستدامة والتشجير",
-      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-sustainability.webp",
+      bgImage: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-12.webp",
       descEn: "Strategic participation in desert rehabilitation, anti-desertification programs, and national afforestation campaigns supporting Saudi Vision 2030.",
       descAr: "مساهمة استراتيجية في مشاريع إعادة تأهيل الغطاء النباتي ومكافحة التصحر، ودعم مبادرات التشجير الوطنية ومستهدفات رؤية المملكة 2030.",
       keyCapabilitiesEn: [

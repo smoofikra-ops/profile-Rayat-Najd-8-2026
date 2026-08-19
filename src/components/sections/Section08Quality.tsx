@@ -3,7 +3,7 @@ import { Section, BilingualContainer, EnglishContent, ArabicContent, EditableTex
 export function Section08Quality({ startPageNumber = 38 }: { startPageNumber?: number }) {
   return (
     <>
-      <Section className="bg-white border-b border-brand-warm/10" pageNumber={startPageNumber} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-palms.webp">
+      <Section className="bg-white border-b border-brand-warm/10" pageNumber={startPageNumber} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-05.webp">
         <BilingualContainer className="mb-12 items-start">
           <EnglishContent>
             <EditableText as="h3" className="typo-eyebrow">Quality & Sustainability</EditableText>

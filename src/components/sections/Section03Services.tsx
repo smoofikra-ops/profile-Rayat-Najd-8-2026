@@ -17,7 +17,7 @@ export function Section03Services({ startPageNumber = 6 }: { startPageNumber?: n
 
         <div className="grid grid-cols-2 gap-8 h-full">
            <ServiceCard
-              image="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-projects.webp"
+              image="https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-09.webp"
               titleEn="Landscape Design"
               titleAr="تصميم المناظر الطبيعية"
               descEn="Garden Design, Villa Landscape Design, Public Landscape Design, Urban Landscape Design."
@@ -35,14 +35,14 @@ export function Section03Services({ startPageNumber = 6 }: { startPageNumber?: n
       <Section className="bg-white" pageNumber={startPageNumber + 1} bgType="pattern">
         <div className="grid grid-cols-2 gap-8 h-full">
            <ServiceCard
-              image="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-trees.webp"
+              image="https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-10.webp"
               titleEn="Maintenance"
               titleAr="الصيانة"
               descEn="Garden Maintenance, Irrigation Maintenance, Tree Maintenance, Pruning, Pest Control."
               descAr="صيانة الحدائق، صيانة الري، صيانة الأشجار، التقليم، مكافحة الآفات."
            />
            <ServiceCard
-              image="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-sustainability.webp"
+              image="https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-05.webp"
               titleEn="Environmental Services"
               titleAr="الخدمات البيئية"
               descEn="Green Riyadh, Afforestation, Desert Greening, Vegetation Development, Environmental Sustainability."

@@ -9,7 +9,7 @@ export function Section09Achievements({ startPageNumber = 40 }: { startPageNumbe
   ];
 
   return (
-    <Section className="bg-brand-forest text-brand-beige border-y border-white/20 relative" pageNumber={startPageNumber} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-sustainability.webp">
+    <Section className="bg-brand-forest text-brand-beige border-y border-white/20 relative" pageNumber={startPageNumber} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-14.webp">
       <div className="absolute inset-0 bg-brand-forest/90 mix-blend-multiply"></div>
       <div className="relative z-10 w-full h-full flex flex-col justify-center px-[70px] py-[80px]">
         <BilingualContainer className="mb-10">

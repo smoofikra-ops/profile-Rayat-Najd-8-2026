@@ -15,7 +15,7 @@ export function Section06Projects({ startPageNumber = 32 }: { startPageNumber?: 
 
   return (
     <>
-      <Section className="bg-brand-forest border-b border-white/20" pageNumber={startPageNumber} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-projects.webp">
+      <Section className="bg-brand-forest border-b border-white/20" pageNumber={startPageNumber} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-09.webp">
         <div className="absolute inset-0 bg-brand-forest/90 mix-blend-multiply"></div>
         <div className="relative z-10">
           <BilingualContainer className="mb-16">

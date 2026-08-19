@@ -7,7 +7,7 @@ export function CoverSection() {
        {/* Background Image - Urban Afforestation */}
       <div className="absolute inset-0 z-0">
           <img 
-            src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/backgrounds/rayat-najd-website-background-hero.webp" 
+            src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/hero-selects/rayat-najd-hero-banner-nursery-01.webp" 
             alt="Urban Afforestation Background" 
             className="w-full h-full object-cover opacity-20 filter contrast-125 mix-blend-overlay"
           />

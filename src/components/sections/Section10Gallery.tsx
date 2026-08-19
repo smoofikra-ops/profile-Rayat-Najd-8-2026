@@ -2,15 +2,15 @@ import { Section, BilingualContainer, EnglishContent, ArabicContent, EditableTex
 
 export function Section10Gallery({ startPageNumber = 41 }: { startPageNumber?: number }) {
   const images = [
-    { title: "Nurseries", titleAr: "المشاتل", specs: "Upload Gallery Image" },
-    { title: "Projects", titleAr: "المشاريع", specs: "Upload Gallery Image" },
-    { title: "Trees", titleAr: "الأشجار", specs: "Upload Gallery Image" },
-    { title: "Plants", titleAr: "النباتات", specs: "Upload Gallery Image" },
-    { title: "Construction", titleAr: "الإنشاءات", specs: "Upload Gallery Image" },
-    { title: "Maintenance", titleAr: "الصيانة", specs: "Upload Gallery Image" },
+    { title: "Nurseries", titleAr: "المشاتل", src: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-04.webp" },
+    { title: "Projects", titleAr: "المشاريع", src: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-03.webp" },
+    { title: "Trees", titleAr: "الأشجار", src: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/trees/rayat-najd-tree-sapling-nursery-01.webp" },
+    { title: "Plants", titleAr: "النباتات", src: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-10.webp" },
+    { title: "Sustainability", titleAr: "الاستدامة", src: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-13.webp" },
+    { title: "Maintenance", titleAr: "الصيانة", src: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-07.webp" },
     { title: "Hardscaping", titleAr: "الهاردسكيب", specs: "Upload Gallery Image" },
-    { title: "Irrigation", titleAr: "الري", specs: "Upload Gallery Image" },
-    { title: "Lighting", titleAr: "الإضاءة", specs: "Upload Gallery Image" }
+    { title: "Irrigation", titleAr: "الري", src: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-11.webp" },
+    { title: "Palms", titleAr: "النخيل", src: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/palm-trees/rayat-najd-palm-tree-nursery-03.webp" }
   ];
 
   return (
@@ -29,7 +29,11 @@ export function Section10Gallery({ startPageNumber = 41 }: { startPageNumber?: n
         <div className="grid grid-cols-3 gap-3 h-[calc(100%-80px)]">
             {images.map((img, i) => (
                <div key={i} className="relative group overflow-hidden rounded-xl shadow-3d border border-brand-warm/10 bg-white break-inside-avoid max-h-[160px]">
-                  <ImagePlaceholder title={img.title} specs={img.specs} className="w-full h-full object-cover border-none !shadow-none rounded-none transition-transform duration-1000 group-hover:scale-110" />
+                  {img.src ? (
+                    <img src={img.src} alt={img.title} className="w-full h-full object-cover border-none rounded-none transition-transform duration-1000 group-hover:scale-110" />
+                  ) : (
+                    <ImagePlaceholder title={img.title} specs={img.specs} className="w-full h-full object-cover border-none !shadow-none rounded-none transition-transform duration-1000 group-hover:scale-110" />
+                  )}
                   <div className="absolute inset-0 bg-gradient-to-t from-brand-forest/90 via-brand-forest/20 to-transparent flex items-end p-4">
                      <div className="w-full flex justify-between items-end">
                         <EditableText as="h4" className="typo-image-label text-white text-[10px]">{img.title}</EditableText>

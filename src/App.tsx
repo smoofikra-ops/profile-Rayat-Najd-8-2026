@@ -2,6 +2,7 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  */
+
 import { CoverSection } from './components/sections/CoverSection';
 import { Section01About } from './components/sections/Section01About';
 import { Section02WhyUs } from './components/sections/Section02WhyUs';
@@ -28,36 +29,69 @@ const CatalogSeparator = () => (
 );
 
 export default function App() {
+  // Centralized page numbering computation
+  // Ensure that each section correctly expects its length and renders that many page components.
+  const pageLengths = {
+    about: 3,
+    whyUs: 2,
+    services: 2,
+    nurseries: 2,
+    capabilities: 9, // SectionCapabilities generates 9 pages
+    products: 19,    // Section05Products generates 1 (cover) + 9 categories * 2 = 19 pages
+    projects: 2,
+    process: 2,
+    quality: 2,
+    achievements: 1,
+    gallery: 1,
+    contact: 1
+  };
+
+  let currentPage = 1;
+  const pAbout = currentPage; currentPage += pageLengths.about;
+  const pWhyUs = currentPage; currentPage += pageLengths.whyUs;
+  const pServices = currentPage; currentPage += pageLengths.services;
+  const pNurseries = currentPage; currentPage += pageLengths.nurseries;
+  const pCapabilities = currentPage; currentPage += pageLengths.capabilities;
+  const pProducts = currentPage; currentPage += pageLengths.products;
+  const pProjects = currentPage; currentPage += pageLengths.projects;
+  const pProcess = currentPage; currentPage += pageLengths.process;
+  const pQuality = currentPage; currentPage += pageLengths.quality;
+  const pAchievements = currentPage; currentPage += pageLengths.achievements;
+  const pGallery = currentPage; currentPage += pageLengths.gallery;
+  const pContact = currentPage; currentPage += pageLengths.contact;
+
   return (
     <div className="min-h-screen bg-brand-beige w-full overflow-x-hidden selection:bg-brand-olive selection:text-white font-sans text-brand-dark relative pb-16">
       <BotanicalBackground />
+      
       <div id="catalog-root" className="w-full relative z-10 flex flex-col items-center">
         <CoverSection />
         <CatalogSeparator />
-        <Section01About startPageNumber={1} />
+        <Section01About startPageNumber={pAbout} />
         <CatalogSeparator />
-        <Section02WhyUs startPageNumber={4} />
+        <Section02WhyUs startPageNumber={pWhyUs} />
         <CatalogSeparator />
-        <Section03Services startPageNumber={6} />
+        <Section03Services startPageNumber={pServices} />
         <CatalogSeparator />
-        <Section04Nurseries startPageNumber={8} />
+        <Section04Nurseries startPageNumber={pNurseries} />
         <CatalogSeparator />
-        <SectionCapabilities startPageNumber={10} />
+        <SectionCapabilities startPageNumber={pCapabilities} />
         <CatalogSeparator />
-        <Section05Products startPageNumber={19} />
+        <Section05Products startPageNumber={pProducts} />
         <CatalogSeparator />
-        <Section06Projects startPageNumber={41} />
+        <Section06Projects startPageNumber={pProjects} />
         <CatalogSeparator />
-        <Section07Process startPageNumber={43} />
+        <Section07Process startPageNumber={pProcess} />
         <CatalogSeparator />
-        <Section08Quality startPageNumber={45} />
+        <Section08Quality startPageNumber={pQuality} />
         <CatalogSeparator />
-        <Section09Achievements startPageNumber={47} />
+        <Section09Achievements startPageNumber={pAchievements} />
         <CatalogSeparator />
-        <Section10Gallery startPageNumber={48} />
+        <Section10Gallery startPageNumber={pGallery} />
         <CatalogSeparator />
-        <Section11Contact pageNumber={49} />
+        <Section11Contact pageNumber={pContact} />
       </div>
+
       <PdfGenerator />
       <GridToggle />
     </div>

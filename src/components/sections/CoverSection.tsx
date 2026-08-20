@@ -57,8 +57,9 @@ export function CoverSection() {
            className="mb-12 relative flex flex-col items-center"
          >
             {/* Logo Image Placeholder */}
-            <div className="w-56 h-56 rounded-full flex items-center justify-center mb-10 bg-white shadow-[0_0_40px_rgba(0,0,0,0.5)] relative group overflow-visible border-4 border-brand-gold z-30">
-               <img src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/01-brand/logo-concepts/rayat-najd-logo-concept-01.png" alt="Rayat Najd Logo" className="w-full h-full object-contain p-4" />
+            <div className="w-56 h-56 md:w-64 md:h-64 rounded-full flex items-center justify-center mb-10 bg-white shadow-[0_15px_50px_rgba(0,0,0,0.6)] relative group overflow-hidden border-4 border-brand-gold z-30 transition-all duration-700 hover:shadow-[0_15px_60px_rgba(202,160,82,0.4)] hover:scale-105">
+               <div className="absolute inset-0 bg-gradient-to-tr from-brand-gold/10 to-transparent rounded-full z-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+               <img src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/01-brand/logo/rayatnajd-logo.png" alt="Rayat Najd Logo" className="w-[75%] h-[75%] object-contain relative z-10 transition-transform duration-700 group-hover:scale-110 drop-shadow-sm" />
             </div>
             
             <EditableText as="h2" className="text-brand-beige font-arabic text-6xl md:text-7xl mb-4 font-normal text-shadow-3d">رايات نجد</EditableText>

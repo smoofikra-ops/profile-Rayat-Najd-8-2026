@@ -101,7 +101,10 @@ export function Section11Contact({ pageNumber = 44 }: { pageNumber?: number }) {
             </ArabicContent>
          </BilingualContainer>
 
-         <div className="mt-20 flex flex-col items-center justify-center gap-4">
+         <div className="mt-20 flex flex-col items-center justify-center gap-6">
+            <div className="w-32 h-32 rounded-full flex items-center justify-center bg-white shadow-[0_5px_20px_rgba(0,0,0,0.1)] border-2 border-brand-warm/30 overflow-hidden relative transition-transform duration-500 hover:scale-105 hover:shadow-[0_8px_25px_rgba(0,0,0,0.15)]">
+               <img src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/01-brand/logo/rayatnajd-logo.png" alt="Rayat Najd Logo" className="w-[75%] h-[75%] object-contain" />
+            </div>
             <div className="w-40 h-40 border border-brand-warm/20 bg-white p-3 shadow-3d rounded-xl">
                <img src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/02-website/utility/rayat-najd-website-qr-code-01.png" alt="QR Code" className="w-full h-full border-none bg-white object-contain" />
             </div>

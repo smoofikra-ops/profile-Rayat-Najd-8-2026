@@ -2,21 +2,21 @@ import { Section, BilingualContainer, EnglishContent, ArabicContent, EditableTex
 
 export function Section06Projects({ startPageNumber = 32 }: { startPageNumber?: number }) {
   const projectTypes = [
-    { en: "Government Projects", ar: "المشاريع الحكومية" },
-    { en: "Municipality Projects", ar: "مشاريع الأمانات والبلديات" },
-    { en: "Villa Projects", ar: "مشاريع الفلل" },
-    { en: "Palaces", ar: "القصور" },
-    { en: "Hotels", ar: "الفنادق" },
-    { en: "Parks", ar: "الحدائق" },
-    { en: "Residential Communities", ar: "المجمعات السكنية" },
-    { en: "Commercial Centers", ar: "المراكز التجارية" },
-    { en: "Sports Facilities", ar: "المرافق الرياضية" }
+    { en: "Government Projects", ar: "المشاريع الحكومية", img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-08.webp" },
+    { en: "Municipality Projects", ar: "مشاريع الأمانات والبلديات", img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-10.webp" },
+    { en: "Villa Projects", ar: "مشاريع الفلل" }, // no verified image
+    { en: "Palaces", ar: "القصور" }, // no verified image
+    { en: "Hotels", ar: "الفنادق" }, // no verified image
+    { en: "Parks", ar: "الحدائق", img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-13.webp" },
+    { en: "Residential Communities", ar: "المجمعات السكنية", img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-12.webp" },
+    { en: "Commercial Centers", ar: "المراكز التجارية", img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-07.webp" },
+    { en: "Sports Facilities", ar: "المرافق الرياضية", img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-15.webp" }
   ];
 
   return (
     <>
       <Section className="bg-brand-forest border-b border-white/20" pageNumber={startPageNumber} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/03-projects/environmental-sustainability/umm-shalfah-afforestation/rayat-najd-umm-shalfah-desert-afforestation-project-09.webp">
-        <div className="absolute inset-0 bg-brand-forest/90 mix-blend-multiply"></div>
+        <div className="absolute inset-0 bg-brand-forest/60 mix-blend-multiply"></div>
         <div className="relative z-10">
           <BilingualContainer className="mb-16">
              <EnglishContent>
@@ -43,7 +43,7 @@ export function Section06Projects({ startPageNumber = 32 }: { startPageNumber?: 
       <Section className="bg-brand-light" pageNumber={startPageNumber + 1} bgType="leaves">
         <div className="grid grid-cols-3 gap-3 h-[calc(100%-80px)]">
            {projectTypes.map((pt, i) => (
-               <ProjectCard key={i} titleEn={pt.en} titleAr={pt.ar} />
+               <ProjectCard key={i} titleEn={pt.en} titleAr={pt.ar} img={pt.img} />
            ))}
         </div>
         <div className="flex justify-center mt-6">
@@ -58,11 +58,11 @@ export function Section06Projects({ startPageNumber = 32 }: { startPageNumber?: 
   );
 }
 
-function ProjectCard({ titleEn, titleAr }: { key?: number | string, titleEn: string, titleAr: string }) {
+function ProjectCard({ titleEn, titleAr, img }: { key?: number | string, titleEn: string, titleAr: string, img?: string }) {
   return (
     <div className="group relative overflow-hidden bg-white flex flex-col rounded-xl shadow-3d border border-brand-warm/10 h-full max-h-[220px] break-inside-avoid">
        <div className="h-32 overflow-hidden relative border-b border-brand-warm/10 shrink-0">
-          <ImagePlaceholder title={titleEn} specs="Upload Project Image" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 border-none !shadow-none rounded-none" />
+          {img ? <img src={img} alt={titleEn} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 border-none rounded-none" /> : <ImagePlaceholder title={titleEn} specs="Upload Project Image" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 border-none !shadow-none rounded-none" />}
        </div>
        <div className="p-4 flex flex-col justify-center flex-grow text-center">
           <EditableText as="h3" className="typo-h4 font-bold text-xs">{titleEn}</EditableText>

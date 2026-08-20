@@ -58,7 +58,11 @@ function ServiceCard({ image, titleEn, titleAr, descEn, descAr }: any) {
   return (
      <div className="group relative overflow-hidden bg-brand-light flex flex-col h-full rounded-2xl shadow-3d border border-brand-warm/10">
         <div className="h-64 overflow-hidden relative">
-           <ImagePlaceholder title={titleEn} specs="Upload Service Image" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 border-none !shadow-none rounded-none" />
+           {image ? (
+              <img src={image} alt={titleEn} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 border-none !shadow-none rounded-none" />
+           ) : (
+              <ImagePlaceholder title={titleEn} specs="Upload Service Image" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 border-none !shadow-none rounded-none" />
+           )}
            <div className="absolute inset-0 bg-gradient-to-t from-brand-forest/90 to-transparent"></div>
            <div className="absolute bottom-6 left-6 right-6 flex justify-between items-end">
               <EditableText as="h3" className="typo-h3 !text-brand-beige text-shadow-3d">{titleEn}</EditableText>

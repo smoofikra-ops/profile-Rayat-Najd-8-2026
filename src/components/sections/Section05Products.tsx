@@ -17,7 +17,6 @@ const categories = [
     items: [
       {
         titleEn: "Date Palm", titleAr: "نخيل التمر", scientific: "Phoenix dactylifera",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/palm-trees/palm-tree-nursery-31.webp",
         indicators: "High Heat Tolerance | High Salinity Tolerance | Economic Crop",
         indicatorsAr: "تحمل عالي للحرارة | تحمل عالي للملوحة | محصول اقتصادي"
       },
@@ -38,7 +37,6 @@ const categories = [
       },
       {
         titleEn: "Royal Palm", titleAr: "النخل الملوكي", scientific: "Roystonea regia",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/palm-trees/palm-tree-nursery-58.webp",
         indicators: "Fast Growing | Urban Landscaping | Medium Irrigation",
         indicatorsAr: "سريع النمو | للمناظر الحضرية | ري متوسط"
       }
@@ -111,37 +109,31 @@ const categories = [
       },
       {
         titleEn: "Samar", titleAr: "السمر", scientific: "Vachellia tortilis",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/drought-tolerant-trees/rayat-najd-drought-tolerant-tree-49.webp",
         indicators: "Very High Heat Tolerance | High Drought Tolerance | Sand Stabilization",
         indicatorsAr: "تحمل شديد للحرارة | تحمل عالي للجفاف | تثبيت الرمال"
       },
       {
         titleEn: "Najdi Talh", titleAr: "الطلح النجدي", scientific: "Vachellia gerrardii",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/drought-tolerant-trees/rayat-najd-drought-tolerant-tree-28.webp",
         indicators: "High Drought Tolerance | Biodiversity Support | Low Irrigation",
         indicatorsAr: "تحمل عالي للجفاف | دعم التنوع البيولوجي | ري منخفض"
       },
       {
         titleEn: "Salam", titleAr: "السلم", scientific: "Vachellia flava",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/drought-tolerant-trees/rayat-najd-drought-tolerant-tree-27.webp",
         indicators: "Very High Drought Tolerance | Desert Greening | Camel Fodder",
         indicatorsAr: "تحمل شديد للجفاف | تخضير الصحراء | علف للإبل"
       },
       {
         titleEn: "Sayal", titleAr: "السيال", scientific: "Vachellia tortilis subsp. raddiana",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/drought-tolerant-trees/rayat-najd-drought-tolerant-tree-03.webp",
         indicators: "High Drought Tolerance | Windbreak | Broad Canopy",
         indicatorsAr: "تحمل عالي للجفاف | مصد للرياح | مظلة واسعة"
       },
       {
         titleEn: "Qarad", titleAr: "القرض", scientific: "Vachellia nilotica",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/drought-tolerant-trees/rayat-najd-drought-tolerant-tree-10.webp",
         indicators: "High Drought Tolerance | High Salinity Tolerance | Mountain Slopes",
         indicatorsAr: "تحمل عالي للجفاف | تحمل عالي للملوحة | للمنحدرات الجبلية"
       },
       {
         titleEn: "Sidr", titleAr: "السدر", scientific: "Ziziphus spina-christi",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/drought-tolerant-trees/rayat-najd-drought-tolerant-tree-34.webp",
         indicators: "High Heat Tolerance | High Drought Tolerance | Honey Production",
         indicatorsAr: "تحمل عالي للحرارة | تحمل عالي للجفاف | إنتاج العسل"
       },
@@ -209,7 +201,6 @@ const categories = [
     items: [
       {
         titleEn: "Yellow Bells", titleAr: "التيكوما", scientific: "Tecoma stans",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/mixed-nursery-stock/rayat-najd-young-nursery-stock-67.webp",
         indicators: "Very High Heat Tolerance | High Drought Tolerance | Hedge",
         indicatorsAr: "تحمل شديد للحرارة | تحمل عالي للجفاف | سياج"
       },
@@ -230,31 +221,26 @@ const categories = [
       },
       {
         titleEn: "Lantana", titleAr: "اللانتانا", scientific: "Lantana camara",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/mixed-nursery-stock/rayat-najd-young-nursery-stock-14.webp",
         indicators: "High Heat Tolerance | High Drought Tolerance | Multicolor Flowers",
         indicatorsAr: "تحمل عالي للحرارة | تحمل عالي للجفاف | زهور متعددة الألوان"
       },
       {
         titleEn: "Crown of Thorns", titleAr: "تاج المسيح", scientific: "Euphorbia milii",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/mixed-nursery-stock/rayat-najd-young-nursery-stock-50.webp",
         indicators: "High Heat Tolerance | Medium Drought Tolerance | Thorny Succulent",
         indicatorsAr: "تحمل عالي للحرارة | تحمل متوسط للجفاف | عصاري شوكي"
       },
       {
         titleEn: "Peacock Flower", titleAr: "برية الطاووس", scientific: "Caesalpinia pulcherrima",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/mixed-nursery-stock/rayat-najd-young-nursery-stock-18.webp",
         indicators: "High Heat Tolerance | High Drought Tolerance | Red/Yellow Flowers",
         indicatorsAr: "تحمل عالي للحرارة | تحمل عالي للجفاف | زهور حمراء/صفراء"
       },
       {
         titleEn: "Chinese Hibiscus", titleAr: "الكركديه", scientific: "Hibiscus rosa-sinensis",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/mixed-nursery-stock/rayat-najd-young-nursery-stock-32.webp",
         indicators: "Medium Heat Tolerance | High Irrigation | Flowering Hedge",
         indicatorsAr: "تحمل متوسط للحرارة | ري عالي | سياج مزهر"
       },
       {
         titleEn: "Oleander", titleAr: "الدفلة", scientific: "Nerium oleander",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/mixed-nursery-stock/rayat-najd-young-nursery-stock-57.webp",
         indicators: "Very High Heat Tolerance | High Drought Tolerance | Municipal Hedge",
         indicatorsAr: "تحمل شديد للحرارة | تحمل عالي للجفاف | سياج بلدي"
       }
@@ -286,7 +272,6 @@ const categories = [
       },
       {
         titleEn: "Umbrella Sedge", titleAr: "السعد المظلي", scientific: "Cyperus alternifolius",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/mixed-nursery-stock/rayat-najd-young-nursery-stock-22.webp",
         indicators: "High Water Need | Water Features | Full Sun",
         indicatorsAr: "احتياج عالي للماء | معالم مائية | شمس كاملة"
       },
@@ -384,7 +369,6 @@ const categories = [
       },
       {
         titleEn: "Ghada", titleAr: "الغضا", scientific: "Haloxylon persicum",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/drought-tolerant-trees/rayat-najd-drought-tolerant-tree-54.webp",
         indicators: "Very High Drought Tolerance | Sand Stabilization | Native Shrub",
         indicatorsAr: "تحمل شديد للجفاف | تثبيت الرمال | شجيرة محلية"
       },
@@ -420,7 +404,6 @@ const categories = [
     items: [
       {
         titleEn: "Bougainvillea", titleAr: "الجهنمية", scientific: "Bougainvillea spectabilis",
-        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/mixed-nursery-stock/rayat-najd-young-nursery-stock-30.webp",
         indicators: "Very High Heat Tolerance | High Drought Tolerance | Flowering Climber",
         indicatorsAr: "تحمل شديد للحرارة | تحمل عالي للجفاف | متسلق مزهر"
       },
@@ -519,7 +502,7 @@ export function Section05Products({ startPageNumber = 14 }: { startPageNumber?: 
                            scientific={item.scientific}
                            descEn={item.indicators}
                            descAr={item.indicatorsAr}
-                           imageUrl={item.img}
+                           imageUrl={(item as any).img}
                          />
                      ))}
                   </div>
@@ -552,8 +535,14 @@ function CategoryDivider({ en, ar, img, pageNum }: { en: string, ar: string, img
     <Section className="bg-brand-forest !p-0" pageNumber={pageNum}>
         <div className="relative w-full h-full min-h-[600px] flex items-center justify-center overflow-hidden">
             <div className="absolute inset-0 z-0">
-               <ImagePlaceholder title={`${en} Cover`} specs="Upload Category Cover Image" className="w-full h-full opacity-40 mix-blend-overlay object-cover border-none !shadow-none" />
-               <img src={img} alt="Background" className="w-full h-full object-cover opacity-30 mix-blend-overlay" />
+               {img ? (
+                 <>
+                   <img src={img} alt={en} className="w-full h-full object-cover" />
+                   <div className="absolute inset-0 bg-brand-forest/40 mix-blend-multiply"></div>
+                 </>
+               ) : (
+                 <ImagePlaceholder title={`${en} Cover`} specs="Upload Category Cover Image" className="w-full h-full object-cover border-none !shadow-none" />
+               )}
             </div>
             <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 flex flex-col items-center justify-center text-center">
                <div className="bg-black/40 backdrop-blur-md px-12 py-8 rounded-3xl border border-white/20 shadow-2xl">

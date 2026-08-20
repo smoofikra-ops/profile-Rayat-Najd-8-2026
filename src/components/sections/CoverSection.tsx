@@ -9,10 +9,10 @@ export function CoverSection() {
           <img 
             src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/hero-selects/rayat-najd-hero-banner-nursery-01.webp" 
             alt="Urban Afforestation Background" 
-            className="w-full h-full object-cover opacity-20 filter contrast-125 mix-blend-overlay"
+            className="w-full h-full object-cover opacity-100"
           />
           {/* A gradient overlay to ensure text is always readable */}
-          <div className="absolute inset-0 bg-gradient-to-b from-brand-forest/60 via-brand-forest/40 to-brand-forest/80 mix-blend-multiply"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-brand-forest/90 via-brand-forest/60 to-brand-forest/90 mix-blend-multiply"></div>
       </div>
 
       {/* Decorative Corner Trees */}
@@ -58,11 +58,7 @@ export function CoverSection() {
          >
             {/* Logo Image Placeholder */}
             <div className="w-56 h-56 rounded-full flex items-center justify-center mb-10 bg-white shadow-[0_0_40px_rgba(0,0,0,0.5)] relative group overflow-visible border-4 border-brand-gold z-30">
-               <ImagePlaceholder
-                  title="Upload Logo"
-                  specs="Click to add logo"
-                  className="w-full h-full rounded-full border-none !shadow-none"
-               />
+               <img src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/01-brand/logo-concepts/rayat-najd-logo-concept-01.png" alt="Rayat Najd Logo" className="w-full h-full object-contain p-4" />
             </div>
             
             <EditableText as="h2" className="text-brand-beige font-arabic text-6xl md:text-7xl mb-4 font-normal text-shadow-3d">رايات نجد</EditableText>

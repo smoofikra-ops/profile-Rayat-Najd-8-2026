@@ -37,7 +37,7 @@ export function Section11Contact({ pageNumber = 44 }: { pageNumber?: number }) {
                      </div>
                      <div>
                         <EditableText as="p" className="text-xs uppercase tracking-widest text-brand-dark/50 mb-1 font-semibold">Email</EditableText>
-                        <EditableText as="p" className="font-medium text-base">info@rayatnajd.com.sa</EditableText>
+                        <EditableText as="p" className="font-medium text-base">info@rayatnajd.com</EditableText>
                      </div>
                   </div>
                   <div className="flex items-center gap-6">
@@ -46,7 +46,7 @@ export function Section11Contact({ pageNumber = 44 }: { pageNumber?: number }) {
                      </div>
                      <div>
                         <EditableText as="p" className="text-xs uppercase tracking-widest text-brand-dark/50 mb-1 font-semibold">Website</EditableText>
-                        <EditableText as="a" href="https://rayatnajd.com.sa" className="font-medium text-base hover:text-brand-gold transition-colors inline-block">rayatnajd.com.sa</EditableText>
+                        <EditableText as="a" href="https://rayatnajd.com" className="font-medium text-base hover:text-brand-gold transition-colors inline-block">rayatnajd.com</EditableText>
                      </div>
                   </div>
                </div>
@@ -82,7 +82,7 @@ export function Section11Contact({ pageNumber = 44 }: { pageNumber?: number }) {
                   <div className="flex items-center justify-end gap-6">
                      <div className="text-right">
                         <EditableText as="p" className="font-sans text-xs uppercase tracking-widest text-brand-dark/50 mb-1 font-semibold">البريد الإلكتروني</EditableText>
-                        <EditableText as="p" className="font-sans font-medium text-base">info@rayatnajd.com.sa</EditableText>
+                        <EditableText as="p" className="font-sans font-medium text-base">info@rayatnajd.com</EditableText>
                      </div>
                      <div className="w-14 h-14 border border-brand-warm/20 rounded-full flex items-center justify-center shrink-0 text-brand-olive bg-white shadow-3d icon-shadow-3d">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
@@ -91,7 +91,7 @@ export function Section11Contact({ pageNumber = 44 }: { pageNumber?: number }) {
                   <div className="flex items-center justify-end gap-6">
                      <div className="text-right">
                         <EditableText as="p" className="font-sans text-xs uppercase tracking-widest text-brand-dark/50 mb-1 font-semibold">الموقع الإلكتروني</EditableText>
-                        <EditableText as="a" href="https://rayatnajd.com.sa" className="font-sans font-medium text-base hover:text-brand-gold transition-colors inline-block">rayatnajd.com.sa</EditableText>
+                        <EditableText as="a" href="https://rayatnajd.com" className="font-sans font-medium text-base hover:text-brand-gold transition-colors inline-block">rayatnajd.com</EditableText>
                      </div>
                      <div className="w-14 h-14 border border-brand-warm/20 rounded-full flex items-center justify-center shrink-0 text-brand-olive bg-white shadow-3d icon-shadow-3d">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>

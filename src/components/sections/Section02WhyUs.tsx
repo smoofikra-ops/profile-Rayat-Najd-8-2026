@@ -99,7 +99,7 @@ export function Section02WhyUs({ startPageNumber = 4 }: { startPageNumber?: numb
       </Section>
 
       <Section className="bg-brand-forest text-brand-beige border-y border-white/20 relative" pageNumber={startPageNumber + 1} bgType="pattern" bgImage="https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/palm-trees/rayat-najd-palm-tree-nursery-02.webp">
-         <div className="absolute inset-0 bg-brand-forest/90 mix-blend-multiply"></div>
+         <div className="absolute inset-0 bg-brand-forest/60 mix-blend-multiply"></div>
          <div className="relative z-10 w-full h-full flex flex-col justify-center px-16 py-12">
             
             <div className="mb-8 text-center">

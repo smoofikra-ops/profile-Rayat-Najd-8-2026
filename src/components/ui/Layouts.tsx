@@ -3,7 +3,8 @@ import { motion } from 'motion/react';
 import { ImageIcon, Info } from 'lucide-react';
 
 export function EditableText({ as: Component = 'div', className = '', children, ...props }: any) {
-  const isDev = (import.meta as any).env.DEV;
+  // @ts-ignore
+  const isDev = import.meta.env.DEV;
   const editableClasses = isDev ? "hover:bg-brand-gold/10 focus:bg-brand-gold/10 rounded px-1 -mx-1" : "";
   return (
     <Component
@@ -30,8 +31,9 @@ export function Section({ children, className = '', id = '', pageNumber, bgType 
     <section id={id} className={`relative w-[210mm] h-[297mm] mx-auto bg-white shadow-2xl mb-8 print:my-0 print:mb-0 print:shadow-none print:border-none overflow-hidden print:h-[297mm] print:page-break-after-always shrink-0 flex flex-col ${className}`}>
       
       {bgImage && (
-        <div className="absolute inset-0 z-0 pointer-events-none opacity-[0.08] mix-blend-multiply">
-           <img src={bgImage} alt="Background" className="w-full h-full object-cover filter grayscale contrast-125" />
+        <div className="absolute inset-0 z-0 pointer-events-none">
+           <img src={bgImage} alt="Background" className="w-full h-full object-cover" />
+           <div className="absolute inset-0 bg-white/90"></div>
         </div>
       )}
 
@@ -89,7 +91,8 @@ interface ImagePlaceholderProps {
 export function ImagePlaceholder({ title = "Image Placeholder", specs, className = "" }: ImagePlaceholderProps) {
   const [imageSrc, setImageSrc] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
-  const isDev = (import.meta as any).env.DEV;
+  // @ts-ignore
+  const isDev = import.meta.env.DEV;
   const [showTooltip, setShowTooltip] = useState(false);
 
   const handleImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {

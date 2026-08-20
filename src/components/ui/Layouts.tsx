@@ -3,10 +3,12 @@ import { motion } from 'motion/react';
 import { ImageIcon, Info } from 'lucide-react';
 
 export function EditableText({ as: Component = 'div', className = '', children, ...props }: any) {
+  const isDev = (import.meta as any).env.DEV;
+  const editableClasses = isDev ? "hover:bg-brand-gold/10 focus:bg-brand-gold/10 rounded px-1 -mx-1" : "";
   return (
     <Component
-      className={`outline-none hover:bg-brand-gold/10 focus:bg-brand-gold/10 transition-colors rounded px-1 -mx-1 ${className}`}
-      contentEditable
+      className={`outline-none transition-colors ${editableClasses} ${className}`}
+      contentEditable={isDev}
       suppressContentEditableWarning
       {...props}
     >
@@ -87,6 +89,7 @@ interface ImagePlaceholderProps {
 export function ImagePlaceholder({ title = "Image Placeholder", specs, className = "" }: ImagePlaceholderProps) {
   const [imageSrc, setImageSrc] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const isDev = (import.meta as any).env.DEV;
   const [showTooltip, setShowTooltip] = useState(false);
 
   const handleImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -99,10 +102,10 @@ export function ImagePlaceholder({ title = "Image Placeholder", specs, className
 
   return (
     <div
-      className={`relative flex flex-col items-center justify-center bg-brand-light border border-brand-warm/20 overflow-visible group shadow-3d cursor-pointer ${className}`}
-      onClick={() => fileInputRef.current?.click()}
+      className={`relative flex flex-col items-center justify-center bg-brand-light border border-brand-warm/20 overflow-visible group shadow-3d ${isDev ? "cursor-pointer" : ""} ${className}`}
+      onClick={() => isDev && fileInputRef.current?.click()}
     >
-       <input type="file" ref={fileInputRef} onChange={handleImageUpload} accept="image/*" className="hidden" />
+       {isDev && <input type="file" ref={fileInputRef} onChange={handleImageUpload} accept="image/*" className="hidden" />}
 
        {imageSrc ? (
           <img src={imageSrc} alt={title} className="absolute inset-0 w-full h-full object-cover z-0 rounded-[inherit]" />
@@ -126,7 +129,7 @@ export function ImagePlaceholder({ title = "Image Placeholder", specs, className
          </>
        )}
 
-       {/* Hotspot */}
+       {isDev && (
        <div
          className="absolute top-4 right-4 z-30 flex items-center justify-center w-8 h-8 rounded-full bg-brand-gold/90 text-white shadow-3d cursor-help hover:bg-brand-gold hover:scale-110 transition-all no-print"
          onMouseEnter={() => setShowTooltip(true)}
@@ -142,6 +145,7 @@ export function ImagePlaceholder({ title = "Image Placeholder", specs, className
              </div>
           )}
        </div>
+       )}
     </div>
   );
 }

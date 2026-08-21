@@ -21,12 +21,12 @@ const categories = [
         indicatorsAr: "تحمل عالي للحرارة | تحمل عالي للملوحة | محصول اقتصادي"
       },
       {
-        titleEn: "Washingtonia robusta", titleAr: "واشنطونيا روبستا", scientific: "Washingtonia robusta",
+        titleEn: "Mexican Fan Palm", titleAr: "واشنطونيا روبستا", scientific: "Washingtonia robusta",
         indicators: "Fast Growing | Street Landscaping | Medium Drought Tolerance",
         indicatorsAr: "سريع النمو | لتشجير الشوارع | تحمل متوسط للجفاف"
       },
       {
-        titleEn: "Washingtonia filifera", titleAr: "واشنطونيا فيليفيرا", scientific: "Washingtonia filifera",
+        titleEn: "California Fan Palm", titleAr: "واشنطونيا فيليفيرا", scientific: "Washingtonia filifera",
         indicators: "High Drought Tolerance | High Salinity Tolerance | Low Irrigation",
         indicatorsAr: "تحمل عالي للجفاف | تحمل عالي للملوحة | ري منخفض"
       },
@@ -103,9 +103,9 @@ const categories = [
         indicatorsAr: "تحمل شديد للجفاف | تحمل عالي للملوحة | جذور عميقة"
       },
       {
-        titleEn: "Farsetia burtoniae", titleAr: "فارسيتيا بورتونيا", scientific: "Farsetia burtoniae",
-        indicators: "Very High Drought Tolerance | Sand Stabilization | Low Irrigation",
-        indicatorsAr: "تحمل شديد للجفاف | تثبيت الرمال | ري منخفض"
+        titleEn: "Arabian Moringa", titleAr: "البان العربي", scientific: "Moringa peregrina",
+        indicators: "Very High Drought Tolerance | Medicinal Oil | Native Tree",
+        indicatorsAr: "تحمل شديد للجفاف | زيوت طبية | شجرة محلية"
       },
       {
         titleEn: "Samar", titleAr: "السمر", scientific: "Vachellia tortilis",
@@ -164,17 +164,17 @@ const categories = [
         indicatorsAr: "تحمل شديد للملوحة | زهور برتقالية زاهية | زراعة ساحلية"
       },
       {
-        titleEn: "Peltophorum", titleAr: "بيلتوفوروم", scientific: "Peltophorum pterocarpum",
+        titleEn: "Copperpod", titleAr: "بيلتوفوروم", scientific: "Peltophorum pterocarpum",
         indicators: "High Drought Tolerance | Golden Yellow Flowers | Umbrella Canopy",
         indicatorsAr: "تحمل عالي للجفاف | زهور صفراء ذهبية | مظلة خيمية"
       },
       {
-        titleEn: "Tipuana tipu", titleAr: "تيبوانا تيبو", scientific: "Tipuana tipu",
+        titleEn: "Tipu Tree", titleAr: "تيبوانا تيبو", scientific: "Tipuana tipu",
         indicators: "Very High Heat Tolerance | Medium Drought Tolerance | Fast Growing",
         indicatorsAr: "تحمل شديد للحرارة | تحمل متوسط للجفاف | سريع النمو"
       },
       {
-        titleEn: "Poinciana", titleAr: "البونسيانا", scientific: "Delonix regia",
+        titleEn: "Royal Poinciana", titleAr: "البونسيانا", scientific: "Delonix regia",
         indicators: "High Drought Tolerance | Broad Canopy | Fiery Red Flowers",
         indicatorsAr: "تحمل عالي للجفاف | مظلة واسعة | زهور حمراء نارية"
       },
@@ -184,12 +184,12 @@ const categories = [
         indicatorsAr: "تحمل متوسط للجفاف | تحمل منخفض للصقيع | زهور أرجوانية"
       },
       {
-        titleEn: "Tabebuia", titleAr: "التابوبيا", scientific: "Tabebuia rosea",
+        titleEn: "Pink Trumpet Tree", titleAr: "التابوبيا", scientific: "Tabebuia rosea",
         indicators: "High Drought Tolerance | Pink Flowers | Urban Landscaping",
         indicatorsAr: "تحمل عالي للجفاف | زهور وردية | للمناظر الحضرية"
       },
       {
-        titleEn: "Acacia Glauca", titleAr: "الأكاسيا جلوكا", scientific: "Senna surattensis",
+        titleEn: "Glossy Shower", titleAr: "كاسيا جلوكا", scientific: "Senna surattensis",
         indicators: "Very High Heat Tolerance | Evergreen | Yellow Flowers",
         indicatorsAr: "تحمل شديد للحرارة | دائم الخضرة | زهور صفراء"
       }
@@ -413,7 +413,7 @@ const categories = [
         indicatorsAr: "تحمل متوسط للحرارة | ري متوسط | شديد العطرية"
       },
       {
-        titleEn: "Indian Jasmine", titleAr: "الياسمين الهندي", scientific: "Jasminum sambac",
+        titleEn: "Arabian Jasmine", titleAr: "الفل", scientific: "Jasminum sambac",
         indicators: "High Heat Tolerance | Medium Irrigation | Aromatic",
         indicatorsAr: "تحمل عالي للحرارة | ري متوسط | عطري"
       },

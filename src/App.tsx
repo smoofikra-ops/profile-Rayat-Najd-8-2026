@@ -4,6 +4,7 @@
  */
 
 import { CoverSection } from './components/sections/CoverSection';
+import { Section00Index } from './components/sections/Section00Index';
 import { Section01About } from './components/sections/Section01About';
 import { Section02WhyUs } from './components/sections/Section02WhyUs';
 import { Section03Services } from './components/sections/Section03Services';
@@ -32,7 +33,7 @@ export default function App() {
   // Centralized page numbering computation
   // Ensure that each section correctly expects its length and renders that many page components.
   const pageLengths = {
-    about: 3,
+    index: 1, about: 3,
     whyUs: 2,
     services: 2,
     nurseries: 2,
@@ -47,6 +48,7 @@ export default function App() {
   };
 
   let currentPage = 1;
+  const pIndex = currentPage; currentPage += pageLengths.index;
   const pAbout = currentPage; currentPage += pageLengths.about;
   const pWhyUs = currentPage; currentPage += pageLengths.whyUs;
   const pServices = currentPage; currentPage += pageLengths.services;
@@ -59,6 +61,33 @@ export default function App() {
   const pAchievements = currentPage; currentPage += pageLengths.achievements;
   const pGallery = currentPage; currentPage += pageLengths.gallery;
   const pContact = currentPage; currentPage += pageLengths.contact;
+  
+  const getRange = (start, length) => 
+    length === 1 ? String(start).padStart(2, '0') : `${String(start).padStart(2, '0')}–${String(start + length - 1).padStart(2, '0')}`;
+
+  const pageRanges = {
+    about: getRange(pAbout, pageLengths.about),
+    whyUs: getRange(pWhyUs, pageLengths.whyUs),
+    services: getRange(pServices, pageLengths.services),
+    nurseries: getRange(pNurseries, pageLengths.nurseries),
+    capabilities: getRange(pCapabilities, pageLengths.capabilities),
+    productsCover: getRange(pProducts, 1),
+    palmTrees: getRange(pProducts + 1, 2),
+    shadeTrees: getRange(pProducts + 3, 2),
+    nativeTrees: getRange(pProducts + 5, 2),
+    ornamentalTrees: getRange(pProducts + 7, 2),
+    shrubs: getRange(pProducts + 9, 2),
+    groundCovers: getRange(pProducts + 11, 2),
+    seasonal: getRange(pProducts + 13, 2),
+    desert: getRange(pProducts + 15, 2),
+    climbing: getRange(pProducts + 17, 2),
+    projects: getRange(pProjects, pageLengths.projects),
+    process: getRange(pProcess, pageLengths.process),
+    quality: getRange(pQuality, pageLengths.quality),
+    achievements: getRange(pAchievements, pageLengths.achievements),
+    gallery: getRange(pGallery, pageLengths.gallery),
+    contact: getRange(pContact, pageLengths.contact)
+  };
 
   return (
     <div className="min-h-screen bg-brand-beige w-full overflow-x-hidden selection:bg-brand-olive selection:text-white font-sans text-brand-dark relative pb-16">
@@ -66,6 +95,8 @@ export default function App() {
       
       <div id="catalog-root" className="w-full relative z-10 flex flex-col items-center">
         <CoverSection />
+        <CatalogSeparator />
+        <Section00Index pageNumber={pIndex} pages={pageRanges} />
         <CatalogSeparator />
         <Section01About startPageNumber={pAbout} />
         <CatalogSeparator />

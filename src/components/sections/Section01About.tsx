@@ -69,7 +69,7 @@ export function Section01About({ startPageNumber = 1 }: { startPageNumber?: numb
           </ArabicContent>
         </BilingualContainer>
         <div className="w-full h-80 relative shadow-3d overflow-hidden rounded-xl border border-brand-warm/20 mt-12 bg-white p-2">
-            <ImagePlaceholder title="Chairman Image" specs="Upload Image" className="w-full h-full object-cover border-none" />
+            <img src="https://nmolabs-cdn.b-cdn.net/Rayat-najd/06-media-library/nursery-photography-al-hair/rayat-najd-al-hair-nursery-riyadh-07.webp" alt="Chairman or Executive View" className="w-full h-full object-cover rounded-lg" />
         </div>
       </Section>
 

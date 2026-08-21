@@ -22,11 +22,13 @@ const categories = [
       },
       {
         titleEn: "Mexican Fan Palm", titleAr: "واشنطونيا روبستا", scientific: "Washingtonia robusta",
+        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/palm-trees/rayat-najd-palm-tree-nursery-63.webp",
         indicators: "Fast Growing | Street Landscaping | Medium Drought Tolerance",
         indicatorsAr: "سريع النمو | لتشجير الشوارع | تحمل متوسط للجفاف"
       },
       {
         titleEn: "California Fan Palm", titleAr: "واشنطونيا فيليفيرا", scientific: "Washingtonia filifera",
+        img: "https://nmolabs-cdn.b-cdn.net/Rayat-najd/04-products/palm-trees/rayat-najd-palm-tree-nursery-65.webp",
         indicators: "High Drought Tolerance | High Salinity Tolerance | Low Irrigation",
         indicatorsAr: "تحمل عالي للجفاف | تحمل عالي للملوحة | ري منخفض"
       },

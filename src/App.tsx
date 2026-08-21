@@ -35,7 +35,7 @@ export default function App() {
   const pageLengths = {
     index: 1, about: 3,
     whyUs: 2,
-    services: 2,
+    services: 1,
     nurseries: 2,
     capabilities: 9, // SectionCapabilities generates 9 pages
     products: 19,    // Section05Products generates 1 (cover) + 9 categories * 2 = 19 pages
